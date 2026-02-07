@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "2804514180",
+    "project_id": "wave-chat-6fa8b",
+    "storage_bucket": "wave-chat-6fa8b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:2804514180:android:b1b6b59dbed79ab854b1d1",
+        "android_client_info": {
+          "package_name": "com.example.wave_chat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDDfJPhhDKM97rAeRhkp8w4k5Qxm-TVgeo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
